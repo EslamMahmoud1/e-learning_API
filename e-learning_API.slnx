@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="e-learning_API/e-learning_API.csproj" />
+  <Project Path="e-learning_API.Tests/e-learning_API.Tests.csproj" />
+</Solution>
